@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Skills, with receipts: each skill on its layer, with a plain-word level and evidence.">
+    <link rel="preload" href="../fonts/IBMPlexSans-VariableFont_wdth,wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/JetBrainsMono-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../assets/favicons/favicon-l1.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../assets/favicons/apple-touch-icon.png">
+    <link rel="mask-icon" href="../assets/favicons/safari-pinned-tab.svg" color="#22d3ee">
+    <link rel="manifest" href="../site.webmanifest">
+    <meta name="theme-color" content="#0b0e11">
+    <link rel="stylesheet" href="../styles/main.css">
+
+    <title>Skills · Raitis Viļums</title>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="navigation-container">
+            <a class="logo" href="../">
+            <span aria-hidden="true" class="code"><span class="code-separator">&lt;</span>rv/<span
+                    class="code-separator">&gt;</span></span>
+                <span class="logo-name">Raitis Viļums</span>
+            </a>
+
+            <button class="menu-toggle" type="button" popovertarget="site-menu">Menu</button>
+
+            <nav class="navigation-menu" id="site-menu" aria-label="Main" popover>
+                <button class="menu-close" type="button" popovertarget="site-menu" popovertargetaction="hide">Close</button>
+                <ul class="navigation" id="navigation">
+                    <li>
+                        <a class="navigation-link" href="../#work">Work</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../#decisions">Decisions</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../#ai-usage-section">AI practice</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../experience/">Experience</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../contact/">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Build version" class="switcher">
+                <a class="switcher-tab switcher-tab-html" href="../" aria-current="page">L1 <span class="switcher-tab-name">HTML/CSS/JS</span></a>
+                <a class="switcher-tab switcher-tab-react">L2 <span class="switcher-tab-name">React / TS</span><span class="visually-hidden">, coming soon</span></a>
+                <a class="switcher-tab switcher-tab-next">L3 <span class="switcher-tab-name">Full stack</span><span class="visually-hidden">, coming soon</span></a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <header class="page-hero">
+            <div class="page-hero-intro">
+                <p class="page-hero-eyebrow">07 / Skills</p>
+                <h1 class="page-title">
+                    <span>Skills, with</span>
+                    <span class="text-muted">receipts.</span>
+                </h1>
+                <p class="page-hero-lead">No percentage bars. Each skill sits on the layer it belongs to, with a plain-word level and a link to where you can see it used.</p>
+            </div>
+
+            <div class="page-hero-aside">
+                <dl class="facts" aria-label="Levels">
+                    <div>
+                        <dt>Expert</dt>
+                        <dd>I’d teach it and review others’ work</dd>
+                    </div>
+                    <div>
+                        <dt>Fluent</dt>
+                        <dd>Daily use, no reference needed</dd>
+                    </div>
+                    <div>
+                        <dt>Working</dt>
+                        <dd>Shipped with it, still check docs</dd>
+                    </div>
+                    <div>
+                        <dt>Learning</dt>
+                        <dd>Building something real with it now</dd>
+                    </div>
+                </dl>
+            </div>
+        </header>
+
+        <section class="skills-catalog" aria-label="Skills">
+            <fieldset class="filter-tabs">
+                <legend class="visually-hidden">Show skills by layer</legend>
+                <label class="filter-tab"><input type="radio" name="skill-filter" value="all" checked> All <span class="filter-count">14</span></label>
+                <label class="filter-tab"><input type="radio" name="skill-filter" value="l1"> <span class="filter-tab-layer">L1</span> Platform <span class="filter-count">4</span></label>
+                <label class="filter-tab"><input type="radio" name="skill-filter" value="l2"> <span class="filter-tab-layer">L2</span> Components <span class="filter-count">3</span></label>
+                <label class="filter-tab"><input type="radio" name="skill-filter" value="l3"> <span class="filter-tab-layer">L3</span> System <span class="filter-count">3</span></label>
+                <label class="filter-tab"><input type="radio" name="skill-filter" value="practice"> Practice <span class="filter-count">4</span></label>
+            </fieldset>
+
+            <div class="data-table-wrapper">
+                <table class="data-table">
+                    <thead>
+                    <tr>
+                        <th scope="col">Skill</th>
+                        <th scope="col">Layer</th>
+                        <th scope="col">Level</th>
+                        <th scope="col">Evidence</th>
+                        <th class="skills-last-used" scope="col">Last used</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr data-layer="l1">
+                        <th scope="row">Semantic HTML</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L1 · Platform</span></td>
+                        <td class="skills-level" data-label="Level">Expert</td>
+                        <td data-label="Evidence"><a class="link-inline" href="../">This site, L1 build</a></td>
+                        <td class="skills-last-used" data-label="Last used">2026</td>
+                    </tr>
+                    <tr data-layer="l1">
+                        <th scope="row">Modern CSS — grid, cascade layers, container queries</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L1 · Platform</span></td>
+                        <td class="skills-level" data-label="Level">Expert</td>
+                        <td data-label="Evidence"><a class="link-inline" href="../#decisions">ADR-002 · shared stylesheet</a></td>
+                        <td class="skills-last-used" data-label="Last used">2026</td>
+                    </tr>
+                    <tr data-layer="l1">
+                        <th scope="row">JavaScript &amp; the DOM</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L1 · Platform</span></td>
+                        <td class="skills-level" data-label="Level">Fluent</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">2026</td>
+                    </tr>
+                    <tr data-layer="l1">
+                        <th scope="row">Web APIs — fetch, history, observers</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L1 · Platform</span></td>
+                        <td class="skills-level" data-label="Level">Fluent</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">2026</td>
+                    </tr>
+                    <tr data-layer="l2">
+                        <th scope="row">React</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L2 · Components</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[This site, L2 build]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="l2">
+                        <th scope="row">TypeScript</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L2 · Components</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="l2">
+                        <th scope="row">State modelling</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L2 · Components</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="l3">
+                        <th scope="row">Next.js</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L3 · System</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[This site, L3 build]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="l3">
+                        <th scope="row">PostgreSQL · Supabase</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L3 · System</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="l3">
+                        <th scope="row">API design</th>
+                        <td data-label="Layer"><span class="skills-layer-label">L3 · System</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="practice">
+                        <th scope="row">Accessibility (WCAG 2.2)</th>
+                        <td data-label="Layer"><span class="skills-layer-label">Practice</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[Audit or case study]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="practice">
+                        <th scope="row">Web performance</th>
+                        <td data-label="Layer"><span class="skills-layer-label">Practice</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="practice">
+                        <th scope="row">Testing</th>
+                        <td data-label="Layer"><span class="skills-layer-label">Practice</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence">[Case study]</td>
+                        <td class="skills-last-used" data-label="Last used">[Year]</td>
+                    </tr>
+                    <tr data-layer="practice">
+                        <th scope="row">AI-assisted development</th>
+                        <td data-label="Layer"><span class="skills-layer-label">Practice</span></td>
+                        <td class="skills-level" data-label="Level">[Level]</td>
+                        <td data-label="Evidence"><a class="link-inline" href="../#ai-usage-section">AI practice</a></td>
+                        <td class="skills-last-used" data-label="Last used">2026</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container colophon">
+        <p>
+            Build
+            <span>L1 html</span>
+        </p>
+        <p>
+            Route
+            <span>/skills/</span>
+        </p>
+        <p>
+            Filter
+            <span class="filter-status"></span>
+        </p>
+        <p>
+            Written by
+            <span>[hand]</span>
+        </p>
+    </div>
+</footer>
+</body>
+</html>

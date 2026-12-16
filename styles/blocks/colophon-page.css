@@ -1,0 +1,94 @@
+@layer blocks {
+    .colophon-section {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xl);
+        padding-bottom: var(--space-xl-5);
+    }
+
+    .build-table-data {
+        td {
+            font-family: var(--font-secondary);
+        }
+
+        .row-heading {
+            width: 20%;
+        }
+    }
+
+    .colophon-note {
+        max-width: var(--container-content);
+        font-size: var(--font-text-sm);
+        color: var(--color-text-muted);
+    }
+
+    .colophon-font-main {
+        font-family: var(--font-main);
+    }
+
+    .colophon-font-mono {
+        font-family: var(--font-secondary);
+    }
+
+    .swatches {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--space-xs);
+        margin-right: var(--space-sm);
+        vertical-align: middle;
+
+        span {
+            inline-size: 12px;
+            block-size: 12px;
+            background-color: var(--swatch);
+        }
+    }
+
+    .provenance {
+        border-top: 1px solid var(--color-line-strong);
+        font-size: var(--font-text-sm);
+
+        > * {
+            padding-block: var(--space-md);
+            border-bottom: 1px solid var(--color-line);
+        }
+    }
+
+    .changelog {
+        container: changelog / inline-size;
+        border-top: 1px solid var(--color-line);
+
+        .changelog-entry {
+            display: grid;
+            grid-template-columns: 7rem 5rem minmax(0, 1fr) auto;
+            gap: var(--space-xl);
+            align-items: baseline;
+            padding-block: var(--space-md);
+            border-bottom: 1px solid var(--color-line);
+            font-size: var(--font-text-sm);
+        }
+
+        :is(time, .changelog-hash) {
+            font-family: var(--font-secondary);
+            font-size: var(--font-label);
+            color: var(--color-text-subtle);
+        }
+
+        .changelog-layer {
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+        }
+    }
+
+    @container changelog (width < 40rem) {
+        .changelog .changelog-entry {
+            grid-template-columns: auto auto minmax(0, 1fr);
+            gap: var(--space-xs) var(--space-md);
+
+            p {
+                grid-row: 2;
+                grid-column: 1 / -1;
+            }
+        }
+    }
+}

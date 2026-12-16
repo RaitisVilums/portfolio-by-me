@@ -1,0 +1,85 @@
+@layer blocks {
+    .skills-catalog {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xl-2);
+        padding-bottom: var(--space-xl-4);
+
+        .data-table-wrapper {
+            align-self: stretch;
+        }
+
+        .skills-layer-label {
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            white-space: nowrap;
+        }
+
+        [data-layer="l1"] .skills-layer-label {
+            color: var(--color-stack-html);
+        }
+
+        [data-layer="l2"] .skills-layer-label {
+            color: var(--color-stack-react);
+        }
+
+        [data-layer="l3"] .skills-layer-label {
+            color: var(--color-stack-next);
+        }
+
+        .skills-level {
+            font-family: var(--font-secondary);
+            color: var(--color-text);
+        }
+
+        .skills-last-used {
+            font-family: var(--font-secondary);
+            text-align: end;
+        }
+
+        &:has(input[value="l1"]:checked) tbody tr:not([data-layer="l1"]),
+        &:has(input[value="l2"]:checked) tbody tr:not([data-layer="l2"]),
+        &:has(input[value="l3"]:checked) tbody tr:not([data-layer="l3"]),
+        &:has(input[value="practice"]:checked) tbody tr:not([data-layer="practice"]) {
+            display: none;
+        }
+    }
+
+    @container data-table (width < 36rem) {
+        .skills-catalog {
+            tbody tr {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                column-gap: var(--space-lg);
+            }
+
+            tbody th {
+                grid-column: 1 / -1;
+            }
+
+            .skills-last-used {
+                text-align: start;
+            }
+        }
+    }
+
+    .filter-status::after {
+        content: "All";
+    }
+
+    :root:has(input[name="skill-filter"][value="l1"]:checked) .filter-status::after {
+        content: "L1 · Platform";
+    }
+
+    :root:has(input[name="skill-filter"][value="l2"]:checked) .filter-status::after {
+        content: "L2 · Components";
+    }
+
+    :root:has(input[name="skill-filter"][value="l3"]:checked) .filter-status::after {
+        content: "L3 · System";
+    }
+
+    :root:has(input[name="skill-filter"][value="practice"]:checked) .filter-status::after {
+        content: "Practice";
+    }
+}

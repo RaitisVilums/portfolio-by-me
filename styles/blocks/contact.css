@@ -6,34 +6,6 @@
         padding-block: var(--space-xl) var(--space-xl-4);
         border-top: 2px solid var(--color-line-strong);
 
-        .contact-email {
-            display: inline-flex;
-            align-items: center;
-            align-self: flex-start;
-            gap: var(--space-lg);
-            font-size: clamp(var(--font-heading-md), 7vi, calc(var(--font-display-xl) * 1.25));
-            overflow-wrap: anywhere;
-            line-height: var(--leading-display-xl);
-            letter-spacing: var(--tracking-display-xl);
-            font-weight: var(--weight-semibold);
-            color: var(--color-accent);
-            transition: color var(--duration-fast);
-
-            svg {
-                width: 0.8em;
-                height: 0.8em;
-                transition: transform var(--duration-fast);
-            }
-
-            &:is(:hover, :focus-visible) {
-                color: var(--color-accent-hover);
-
-                svg {
-                    transform: translateX(var(--space-sm));
-                }
-            }
-        }
-
         .contact-footer {
             display: flex;
             flex-wrap: wrap;
@@ -65,14 +37,44 @@
         }
     }
 
-    .availability {
+    .contact-email {
         display: inline-flex;
         align-items: center;
+        align-self: flex-start;
+        gap: var(--space-lg);
+        font-size: var(--contact-email-size, clamp(var(--font-heading-md), 7vi, calc(var(--font-display-xl) * 1.25)));
+        overflow-wrap: anywhere;
+        line-height: var(--leading-display-xl);
+        letter-spacing: var(--tracking-display-xl);
+        font-weight: var(--weight-semibold);
+        color: var(--color-accent);
+        transition: color var(--duration-fast);
+
+        svg {
+            width: 0.8em;
+            height: 0.8em;
+            transition: transform var(--duration-fast);
+        }
+
+        &:is(:hover, :focus-visible) {
+            color: var(--color-accent-hover);
+
+            svg {
+                transform: translateX(var(--space-sm));
+            }
+        }
+    }
+
+    .availability {
+        display: inline-flex;
+        align-items: flex-start;
         gap: var(--space-sm);
         color: var(--color-success);
 
         &::before {
             content: "";
+            flex-shrink: 0;
+            margin-block-start: calc(0.5lh - 3px);
             inline-size: 6px;
             block-size: 6px;
             border-radius: var(--radius-full);

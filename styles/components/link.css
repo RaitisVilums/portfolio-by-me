@@ -34,4 +34,18 @@
             color: var(--color-text);
         }
     }
+
+    .link:not([href]) {
+        color: var(--color-text-subtle);
+        text-decoration: none;
+        cursor: default;
+
+        &:hover {
+            color: var(--color-text-subtle);
+
+            svg {
+                transform: none;
+            }
+        }
+    }
 }

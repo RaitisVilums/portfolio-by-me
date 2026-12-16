@@ -5,7 +5,7 @@
 
         > div {
             display: grid;
-            grid-template-columns: 6rem minmax(0, 1fr);
+            grid-template-columns: var(--facts-label, 6rem) minmax(0, 1fr);
             gap: var(--space-lg);
             align-items: baseline;
             padding-block: var(--space-sm);

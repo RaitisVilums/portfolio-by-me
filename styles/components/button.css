@@ -56,4 +56,10 @@
             outline: 1px solid var(--color-text);
         }
     }
+
+    a.btn:not([href]) {
+        opacity: 0.45;
+        cursor: default;
+        pointer-events: none;
+    }
 }

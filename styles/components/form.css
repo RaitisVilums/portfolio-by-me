@@ -1,0 +1,91 @@
+@layer components {
+    .form {
+        container: form / inline-size;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xl);
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-xl);
+    }
+
+    .field {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+
+    .field-label {
+        font-family: var(--font-secondary);
+        font-size: var(--font-text-sm);
+        font-weight: var(--weight-semibold);
+    }
+
+    .field-control {
+        inline-size: 100%;
+        min-block-size: 48px;
+        padding: var(--space-md) var(--space-lg);
+        border: 1px solid var(--color-line-strong);
+        border-radius: var(--radius-sm);
+        background-color: var(--color-surface);
+        color: var(--color-text);
+        font: inherit;
+        font-size: var(--font-text-md);
+
+        &::placeholder {
+            color: var(--color-text-subtle);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--color-focus-ring);
+            outline-offset: 2px;
+        }
+
+        &:user-invalid {
+            border-color: var(--color-danger);
+        }
+    }
+
+    textarea.field-control {
+        min-block-size: 10rem;
+        resize: vertical;
+    }
+
+    .field-hint {
+        font-size: var(--font-text-sm);
+        color: var(--color-text-muted);
+    }
+
+    .field-error {
+        display: none;
+        font-size: var(--font-text-sm);
+        color: var(--color-danger);
+    }
+
+    .field:has(.field-control:user-invalid) .field-error {
+        display: block;
+    }
+
+    .form-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-md) var(--space-xl);
+        font-size: var(--font-text-sm);
+        color: var(--color-text-muted);
+
+        .btn {
+            font-family: var(--font-secondary);
+            min-block-size: 48px;
+        }
+    }
+
+    @container form (width < 26rem) {
+        .form-row {
+            grid-template-columns: 1fr;
+        }
+    }
+}

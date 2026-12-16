@@ -1,0 +1,77 @@
+@layer blocks {
+    .roles {
+        container: roles / inline-size;
+
+        .role {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: var(--space-xl);
+            padding-block: var(--space-xl-2);
+            border-bottom: 1px solid var(--color-line);
+        }
+
+        .role-meta {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+            font-family: var(--font-secondary);
+            font-size: var(--font-text-sm);
+
+            .footprint-bars {
+                margin-top: var(--space-sm);
+            }
+        }
+
+        .role-type {
+            font-size: var(--font-eyebrow);
+            color: var(--color-text-subtle);
+        }
+
+        .role-main {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+        }
+
+        .role-title {
+            font-size: var(--font-heading-sm);
+            line-height: var(--leading-heading-sm);
+            font-weight: var(--weight-semibold);
+        }
+
+        .role-company {
+            font-size: var(--font-text-sm);
+            color: var(--color-text-muted);
+        }
+
+        .role-context {
+            margin-top: var(--space-sm);
+            font-size: var(--font-text-sm);
+            color: var(--color-text-muted);
+        }
+
+        .role-outcomes {
+            border-top: 1px solid var(--color-line);
+            font-size: var(--font-text-sm);
+
+            li {
+                padding-block: var(--space-sm);
+                border-bottom: 1px solid var(--color-line);
+            }
+        }
+
+        .role-stack {
+            margin-top: var(--space-md);
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            color: var(--color-text-subtle);
+        }
+    }
+
+    @container roles (width < 48rem) {
+        .roles .role {
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+        }
+    }
+}

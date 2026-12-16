@@ -1,0 +1,94 @@
+@layer blocks {
+    .principle-cards {
+        container: principle-cards / inline-size;
+        counter-reset: principle-card;
+        border-top: 1px solid var(--color-line-strong);
+        margin-bottom: var(--space-xl-4);
+
+        .principle-card {
+            counter-increment: principle-card;
+            display: grid;
+            grid-template-columns: 9rem minmax(0, 1fr);
+            padding-block: var(--space-xl-2);
+            border-bottom: 1px solid var(--color-line);
+
+            &::before {
+                content: counter(principle-card, decimal-leading-zero) / "";
+                font-family: var(--font-secondary);
+                font-size: var(--font-display);
+                line-height: var(--leading-display);
+                color: var(--color-line-strong);
+            }
+        }
+
+        .principle-card-body {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+        }
+
+        .principle-card-title {
+            font-size: var(--font-heading-md);
+            line-height: var(--leading-heading-md);
+            font-weight: var(--weight-semibold);
+        }
+
+        .principle-card-lead {
+            max-width: 60ch;
+            font-size: var(--font-text-lg);
+            line-height: var(--leading-text-lg);
+            color: var(--color-text-muted);
+        }
+
+        .principle-card-detail {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: var(--space-xl);
+            margin-top: var(--space-lg);
+            padding-top: var(--space-lg);
+            border-top: 1px solid var(--color-line);
+            font-size: var(--font-text-sm);
+
+            dt {
+                margin-bottom: var(--space-xs);
+                font-family: var(--font-secondary);
+                font-size: var(--font-eyebrow);
+                color: var(--color-text-muted);
+            }
+
+            .principle-card-cost {
+                color: var(--color-text-muted);
+            }
+
+            a {
+                font-family: var(--font-secondary);
+                font-size: var(--font-eyebrow);
+                color: var(--color-accent);
+                text-decoration: underline;
+                text-underline-offset: var(--space-xs);
+
+                &:is(:hover, :focus-visible) {
+                    color: var(--color-text);
+                }
+            }
+        }
+    }
+
+    @container principle-cards (width < 48rem) {
+        .principle-cards {
+            .principle-card {
+                grid-template-columns: 1fr;
+                gap: var(--space-sm);
+
+                &::before {
+                    font-size: var(--font-heading-lg);
+                }
+            }
+
+            .principle-card-detail {
+                grid-template-columns: 1fr;
+                gap: var(--space-lg);
+            }
+        }
+    }
+}

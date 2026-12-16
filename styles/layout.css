@@ -30,4 +30,13 @@
             row-gap: var(--space-xl-4);
         }
     }
+
+    .split-section-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        @media (width < 60rem) {
+            grid-template-columns: 1fr;
+            row-gap: var(--space-xl-4);
+        }
+    }
 }

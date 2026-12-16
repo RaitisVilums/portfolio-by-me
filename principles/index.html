@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How I decide when it’s not obvious: six rules and what each one costs.">
+    <link rel="preload" href="../fonts/IBMPlexSans-VariableFont_wdth,wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/JetBrainsMono-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../assets/favicons/favicon-l1.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../assets/favicons/apple-touch-icon.png">
+    <link rel="mask-icon" href="../assets/favicons/safari-pinned-tab.svg" color="#22d3ee">
+    <link rel="manifest" href="../site.webmanifest">
+    <meta name="theme-color" content="#0b0e11">
+    <link rel="stylesheet" href="../styles/main.css">
+
+    <title>Principles · Raitis Viļums</title>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="navigation-container">
+            <a class="logo" href="../">
+            <span aria-hidden="true" class="code"><span class="code-separator">&lt;</span>rv/<span
+                    class="code-separator">&gt;</span></span>
+                <span class="logo-name">Raitis Viļums</span>
+            </a>
+
+            <button class="menu-toggle" type="button" popovertarget="site-menu">Menu</button>
+
+            <nav class="navigation-menu" id="site-menu" aria-label="Main" popover>
+                <button class="menu-close" type="button" popovertarget="site-menu" popovertargetaction="hide">Close</button>
+                <ul class="navigation" id="navigation">
+                    <li>
+                        <a class="navigation-link" href="../#work">Work</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../#decisions">Decisions</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../#ai-usage-section">AI practice</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../experience/">Experience</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../contact/">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Build version" class="switcher">
+                <a class="switcher-tab switcher-tab-html" href="../" aria-current="page">L1 <span class="switcher-tab-name">HTML/CSS/JS</span></a>
+                <a class="switcher-tab switcher-tab-react">L2 <span class="switcher-tab-name">React / TS</span><span class="visually-hidden">, coming soon</span></a>
+                <a class="switcher-tab switcher-tab-next">L3 <span class="switcher-tab-name">Full stack</span><span class="visually-hidden">, coming soon</span></a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <header class="page-hero">
+            <div class="page-hero-intro">
+                <p class="page-hero-eyebrow">05 / Principles</p>
+                <h1 class="page-title">
+                    <span>How I decide</span>
+                    <span class="text-muted">when it’s not obvious.</span>
+                </h1>
+            </div>
+
+            <div class="page-hero-aside">
+                <p class="page-hero-lead">Six rules I return to when trade-offs get close. Each one names what it costs — a principle that costs nothing isn’t deciding anything.</p>
+            </div>
+        </header>
+
+        <ol class="principle-cards">
+            <li class="principle-card">
+                <div class="principle-card-body">
+                    <h2 class="principle-card-title">Platform first</h2>
+                    <p class="principle-card-lead">Reach for what the browser already does before adding a layer on top of it.</p>
+                    <dl class="principle-card-detail">
+                        <div>
+                            <dt>In practice</dt>
+                            <dd>A &lt;dialog&gt; before a modal library; CSS grid before a layout component.</dd>
+                        </div>
+                        <div>
+                            <dt>The cost I accept</dt>
+                            <dd class="principle-card-cost">Sometimes more code to write by hand, and fewer ready-made patterns.</dd>
+                        </div>
+                        <div>
+                            <dt>See it in</dt>
+                            <dd><a href="../">L1 build <span aria-hidden="true">→</span></a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </li>
+            <li class="principle-card">
+                <div class="principle-card-body">
+                    <h2 class="principle-card-title">Every abstraction pays rent</h2>
+                    <p class="principle-card-lead">A dependency or layer must save more than it costs to understand, update and debug.</p>
+                    <dl class="principle-card-detail">
+                        <div>
+                            <dt>In practice</dt>
+                            <dd>Each new package gets a one-line justification in the decision log.</dd>
+                        </div>
+                        <div>
+                            <dt>The cost I accept</dt>
+                            <dd class="principle-card-cost">Slower starts on new projects.</dd>
+                        </div>
+                        <div>
+                            <dt>See it in</dt>
+                            <dd><a href="../#decisions">ADR-001 <span aria-hidden="true">→</span></a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </li>
+            <li class="principle-card">
+                <div class="principle-card-body">
+                    <h2 class="principle-card-title">Accessible by construction</h2>
+                    <p class="principle-card-lead">Semantics first, ARIA only where HTML runs out, and keyboard paths designed rather than patched.</p>
+                    <dl class="principle-card-detail">
+                        <div>
+                            <dt>In practice</dt>
+                            <dd>Every component is checked with keyboard and a screen reader before review.</dd>
+                        </div>
+                        <div>
+                            <dt>The cost I accept</dt>
+                            <dd class="principle-card-cost">Design constraints some visual ideas don’t survive.</dd>
+                        </div>
+                        <div>
+                            <dt>See it in</dt>
+                            <dd><a href="../work/design-system/">Case study 01 <span aria-hidden="true">→</span></a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </li>
+            <li class="principle-card">
+                <div class="principle-card-body">
+                    <h2 class="principle-card-title">Tools accelerate, judgement decides</h2>
+                    <p class="principle-card-lead">Generators, frameworks and AI make me faster. None of them gets the final say on what ships.</p>
+                    <dl class="principle-card-detail">
+                        <div>
+                            <dt>In practice</dt>
+                            <dd>AI output is read as if a stranger wrote it, and labelled in the case study.</dd>
+                        </div>
+                        <div>
+                            <dt>The cost I accept</dt>
+                            <dd class="principle-card-cost">Reviewing takes time the tool appeared to save.</dd>
+                        </div>
+                        <div>
+                            <dt>See it in</dt>
+                            <dd><a href="../#ai-usage-section">AI practice <span aria-hidden="true">→</span></a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </li>
+            <li class="principle-card">
+                <div class="principle-card-body">
+                    <h2 class="principle-card-title">Boring to operate</h2>
+                    <p class="principle-card-lead">The best system is the one nobody has to think about at 3 a.m.</p>
+                    <dl class="principle-card-detail">
+                        <div>
+                            <dt>In practice</dt>
+                            <dd>[Your example — e.g. idempotent jobs, explicit timeouts, one way to deploy.]</dd>
+                        </div>
+                        <div>
+                            <dt>The cost I accept</dt>
+                            <dd class="principle-card-cost">[What you give up.]</dd>
+                        </div>
+                        <div>
+                            <dt>See it in</dt>
+                            <dd>[Case study]</dd>
+                        </div>
+                    </dl>
+                </div>
+            </li>
+            <li class="principle-card">
+                <div class="principle-card-body">
+                    <h2 class="principle-card-title">Write the decision down</h2>
+                    <p class="principle-card-lead">If a choice was hard to make, it will be hard to remember why. Record it while the reasons are fresh.</p>
+                    <dl class="principle-card-detail">
+                        <div>
+                            <dt>In practice</dt>
+                            <dd>Short decision records with options, verdict and consequences.</dd>
+                        </div>
+                        <div>
+                            <dt>The cost I accept</dt>
+                            <dd class="principle-card-cost">Ten minutes per decision that feel unnecessary at the time.</dd>
+                        </div>
+                        <div>
+                            <dt>See it in</dt>
+                            <dd><a href="../#decisions">Decision log <span aria-hidden="true">→</span></a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </li>
+        </ol>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container colophon">
+        <p>
+            Build
+            <span>L1 html</span>
+        </p>
+        <p>
+            Route
+            <span>/principles/</span>
+        </p>
+        <p>
+            Commit
+            <span>[hash]</span>
+        </p>
+        <p>
+            Written by
+            <span>[hand]</span>
+        </p>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Let’s talk about what you’re building.">
+    <link rel="preload" href="../fonts/IBMPlexSans-VariableFont_wdth,wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../fonts/JetBrainsMono-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../assets/favicons/favicon-l1.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../assets/favicons/apple-touch-icon.png">
+    <link rel="mask-icon" href="../assets/favicons/safari-pinned-tab.svg" color="#22d3ee">
+    <link rel="manifest" href="../site.webmanifest">
+    <meta name="theme-color" content="#0b0e11">
+    <link rel="stylesheet" href="../styles/main.css">
+
+    <title>Contact · Raitis Viļums</title>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="navigation-container">
+            <a class="logo" href="../">
+            <span aria-hidden="true" class="code"><span class="code-separator">&lt;</span>rv/<span
+                    class="code-separator">&gt;</span></span>
+                <span class="logo-name">Raitis Viļums</span>
+            </a>
+
+            <button class="menu-toggle" type="button" popovertarget="site-menu">Menu</button>
+
+            <nav class="navigation-menu" id="site-menu" aria-label="Main" popover>
+                <button class="menu-close" type="button" popovertarget="site-menu" popovertargetaction="hide">Close</button>
+                <ul class="navigation" id="navigation">
+                    <li>
+                        <a class="navigation-link" href="../#work">Work</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../#decisions">Decisions</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../#ai-usage-section">AI practice</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../experience/">Experience</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../contact/" aria-current="page">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Build version" class="switcher">
+                <a class="switcher-tab switcher-tab-html" href="../" aria-current="page">L1 <span class="switcher-tab-name">HTML/CSS/JS</span></a>
+                <a class="switcher-tab switcher-tab-react">L2 <span class="switcher-tab-name">React / TS</span><span class="visually-hidden">, coming soon</span></a>
+                <a class="switcher-tab switcher-tab-next">L3 <span class="switcher-tab-name">Full stack</span><span class="visually-hidden">, coming soon</span></a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <div class="contact-page">
+            <div class="contact-page-intro">
+                <p class="page-hero-eyebrow">08 / Contact</p>
+                <h1 class="page-title">
+                    <span>Let’s talk about</span>
+                    <span class="text-muted">what you’re building.</span>
+                </h1>
+                <a class="contact-email" href="mailto:rvilums80@gmail.com">rvilums80@gmail.com
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+                <p class="availability">Available [from MONTH] · replies within [2] working days</p>
+                <dl class="facts">
+                    <div>
+                        <dt>Looking for</dt>
+                        <dd>[Role type · seniority]</dd>
+                    </div>
+                    <div>
+                        <dt>Location</dt>
+                        <dd>Riga, Latvia · [remote or hybrid]</dd>
+                    </div>
+                    <div>
+                        <dt>Time zone</dt>
+                        <dd>UTC+2 / +3</dd>
+                    </div>
+                    <div>
+                        <dt>Elsewhere</dt>
+                        <dd><a href="https://github.com/RaitisVilums" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/raitis-vilums-9a0649252" target="_blank" rel="noopener">LinkedIn</a> · <a href="../assets/cv.pdf" download="RaitisVilums_CV.pdf">CV</a></dd>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="contact-page-form">
+                <form class="form" action="mailto:rvilums80@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-row">
+                        <div class="field">
+                            <label class="field-label" for="contact-name">Name</label>
+                            <input class="field-control" id="contact-name" name="name" type="text" autocomplete="name" placeholder="Ada Lovelace" required>
+                        </div>
+                        <div class="field">
+                            <label class="field-label" for="contact-email">Email</label>
+                            <input class="field-control" id="contact-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Enter a full address, like name@company.com">
+                            <p class="field-error">Enter a full address, like name@company.com</p>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label class="field-label" for="contact-about">About</label>
+                        <select class="field-control" id="contact-about" name="about">
+                            <option>A role on your team</option>
+                            <option>[A freelance project]</option>
+                            <option>[Something else]</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label class="field-label" for="contact-message">Message</label>
+                        <textarea class="field-control" id="contact-message" name="message" required aria-describedby="contact-message-hint"></textarea>
+                        <p class="field-hint" id="contact-message-hint">A few lines is plenty. What you’re building and where I’d fit.</p>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="submit">Send message <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        <p>Or email directly — same inbox.</p>
+                    </div>
+                </form>
+
+                <section class="form-notes" aria-labelledby="form-notes-title">
+                    <h2 class="form-notes-title" id="form-notes-title"><span class="span-html">L1</span> How this form works in this build</h2>
+                    <dl class="form-notes-list">
+                        <div>
+                            <dt>Validation</dt>
+                            <dd>Native constraint validation. The error message is shown by CSS <code>:user-invalid</code>, no script.</dd>
+                        </div>
+                        <div>
+                            <dt>Submission</dt>
+                            <dd>[Form-handling service]. Until then the form opens your email app.</dd>
+                        </div>
+                        <div>
+                            <dt>Without JavaScript</dt>
+                            <dd>Works the same: there is no JavaScript on this page.</dd>
+                        </div>
+                    </dl>
+                </section>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container colophon">
+        <p>
+            Build
+            <span>L1 html</span>
+        </p>
+        <p>
+            Route
+            <span>/contact/</span>
+        </p>
+        <p>
+            Commit
+            <span>[hash]</span>
+        </p>
+        <p>
+            Written by
+            <span>[hand]</span>
+        </p>
+    </div>
+</footer>
+</body>
+</html>
