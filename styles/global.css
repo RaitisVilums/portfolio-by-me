@@ -12,6 +12,12 @@
         counter-reset: section;
     }
 
+    @media (prefers-reduced-motion: no-preference) {
+        html {
+            scroll-behavior: smooth;
+        }
+    }
+
     table {
         border-collapse: collapse;
         text-align: left;

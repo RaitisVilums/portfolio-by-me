@@ -1,0 +1,26 @@
+@layer components {
+    .breadcrumb ol {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-sm);
+        font-family: var(--font-secondary);
+        font-size: var(--font-eyebrow);
+        color: var(--color-text-muted);
+    }
+
+    .breadcrumb li + li::before {
+        content: "/" / "";
+        margin-right: var(--space-sm);
+        color: var(--color-text-subtle);
+    }
+
+    .breadcrumb a:is(:hover, :focus-visible) {
+        color: var(--color-text);
+        text-decoration: underline;
+        text-underline-offset: var(--space-xs);
+    }
+
+    .breadcrumb [aria-current="page"] {
+        color: var(--color-text);
+    }
+}

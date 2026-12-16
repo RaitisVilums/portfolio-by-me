@@ -23,4 +23,15 @@
             }
         }
     }
+
+    .link-inline {
+        color: var(--color-accent);
+        text-decoration: underline;
+        text-underline-offset: var(--space-xs);
+        transition: color var(--duration-fast);
+
+        &:is(:hover, :focus-visible) {
+            color: var(--color-text);
+        }
+    }
 }

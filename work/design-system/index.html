@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="One React and TypeScript component library on Vanilla Extract, aligned with the Figma design tokens. [Second sentence: the one result that matters.]">
+    <link rel="preload" href="../../fonts/IBMPlexSans-VariableFont_wdth,wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../../fonts/JetBrainsMono-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="icon" href="../../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../../assets/favicons/favicon-l1.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../assets/favicons/apple-touch-icon.png">
+    <link rel="mask-icon" href="../../assets/favicons/safari-pinned-tab.svg" color="#22d3ee">
+    <link rel="manifest" href="../../site.webmanifest">
+    <meta name="theme-color" content="#0b0e11">
+    <link rel="stylesheet" href="../../styles/main.css">
+
+    <title>Company-wide design system · Case study · Raitis Viļums</title>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="navigation-container">
+            <a class="logo" href="../../">
+            <span aria-hidden="true" class="code"><span class="code-separator">&lt;</span>rv/<span
+                    class="code-separator">&gt;</span></span>
+                <span class="logo-name">Raitis Viļums</span>
+            </a>
+
+            <button class="menu-toggle" type="button" popovertarget="site-menu">Menu</button>
+
+            <nav class="navigation-menu" id="site-menu" aria-label="Main" popover>
+                <button class="menu-close" type="button" popovertarget="site-menu" popovertargetaction="hide">Close</button>
+                <ul class="navigation" id="navigation">
+                    <li>
+                        <a class="navigation-link" href="../../#work" aria-current="true">Work</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../../#decisions">Decisions</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../../#ai-usage-section">AI practice</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../../#experience">Experience</a>
+                    </li>
+                    <li>
+                        <a class="navigation-link" href="../../#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Build version" class="switcher">
+                <a class="switcher-tab switcher-tab-html" href="../../" aria-current="page">L1 <span class="switcher-tab-name">HTML/CSS/JS</span></a>
+                <a class="switcher-tab switcher-tab-react" href="../../">L2 <span class="switcher-tab-name">React / TS</span></a>
+                <a class="switcher-tab switcher-tab-next" href="../../">L3 <span class="switcher-tab-name">Full stack</span></a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <nav class="breadcrumb case-breadcrumb" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="../../#work">Work</a></li>
+                <li aria-current="page">design-system</li>
+            </ol>
+        </nav>
+
+        <header class="case-hero">
+            <div class="case-hero-intro">
+                <p class="case-hero-eyebrow">Case study 01</p>
+                <h1 class="page-title">Company-wide design system</h1>
+                <p class="case-hero-standfirst">One React and TypeScript component library on Vanilla Extract, aligned with the Figma design tokens. [Second sentence: the one result that matters.]</p>
+                <div class="footprint">
+                    <div class="footprint-layers">
+                        <div class="footprint-bars" aria-hidden="true">
+                            <span class="footprint-bar footprint-bar-html is-active"></span>
+                            <span class="footprint-bar footprint-bar-react is-active"></span>
+                            <span class="footprint-bar footprint-bar-next"></span>
+                        </div>
+                        <p>Footprint</p>
+                        <ul class="footprint-labels" aria-label="Layers"><li>L1</li><li>L2</li></ul>
+                    </div>
+                </div>
+            </div>
+
+            <dl class="facts">
+                <div>
+                    <dt>Role</dt>
+                    <dd>Software Developer (Front-end)</dd>
+                </div>
+                <div>
+                    <dt>Period</dt>
+                    <dd><time datetime="2023">2023</time> — <time datetime="2026">2026</time></dd>
+                </div>
+                <div>
+                    <dt>Team</dt>
+                    <dd>[Size and shape]</dd>
+                </div>
+                <div>
+                    <dt>Stack</dt>
+                    <dd>React · TypeScript · Vanilla Extract · Figma</dd>
+                </div>
+                <div>
+                    <dt>Links</dt>
+                    <dd>[Live] · [Source]</dd>
+                </div>
+            </dl>
+        </header>
+
+        <dl class="metrics" aria-label="Outcomes">
+            <div>
+                <dt>[Metric]</dt>
+                <dd class="metric-value"><span class="metric-before">[n]</span> <span aria-hidden="true">→</span><span class="visually-hidden">to</span> [n] [unit]</dd>
+                <dd class="metric-note">[Measured how, over what period]</dd>
+            </div>
+            <div>
+                <dt>[Metric]</dt>
+                <dd class="metric-value"><span class="metric-before">[n]</span> <span aria-hidden="true">→</span><span class="visually-hidden">to</span> [n] [unit]</dd>
+                <dd class="metric-note">[Measured how]</dd>
+            </div>
+            <div>
+                <dt>[Metric]</dt>
+                <dd class="metric-value"><span class="metric-before">[n]</span> <span aria-hidden="true">→</span><span class="visually-hidden">to</span> [n] [unit]</dd>
+                <dd class="metric-note">[Measured how]</dd>
+            </div>
+        </dl>
+
+        <div class="case-layout">
+            <nav class="toc case-toc" aria-labelledby="toc-title">
+                <p class="toc-title" id="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#problem">Problem</a></li>
+                    <li><a href="#constraints">Constraints</a></li>
+                    <li><a href="#architecture">Architecture</a></li>
+                    <li><a href="#decisions">Key decisions</a></li>
+                    <li><a href="#ai-ledger">AI ledger</a></li>
+                    <li><a href="#result">Result</a></li>
+                    <li><a href="#what-id-change">What I’d change</a></li>
+                </ol>
+            </nav>
+
+            <div class="case-content">
+                <section class="case-section" id="problem" aria-labelledby="problem-title">
+                    <div class="page-heading-wrapper">
+                        <h2 class="page-subtitle" id="problem-title">Problem</h2>
+                    </div>
+                    <div class="case-prose">
+                        <p>[What was broken, for whom, and what it cost. One paragraph, concrete, with the number that made it urgent.]</p>
+                        <p class="text-muted">[Optional second paragraph: what had already been tried, and why it didn’t hold.]</p>
+                    </div>
+                </section>
+
+                <section class="case-section" id="constraints" aria-labelledby="constraints-title">
+                    <div class="page-heading-wrapper">
+                        <h2 class="page-subtitle" id="constraints-title">Constraints</h2>
+                    </div>
+                    <div class="data-table-wrapper">
+                        <table class="data-table">
+                            <thead>
+                            <tr>
+                                <th scope="col">Constraint</th>
+                                <th scope="col">Source</th>
+                                <th scope="col">What it ruled out</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <th scope="row">[Constraint]</th>
+                                <td class="data-table-code" data-label="Source">[Source]</td>
+                                <td data-label="What it ruled out">[What it ruled out]</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">[Constraint]</th>
+                                <td class="data-table-code" data-label="Source">[Source]</td>
+                                <td data-label="What it ruled out">[What it ruled out]</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">[Constraint]</th>
+                                <td class="data-table-code" data-label="Source">[Source]</td>
+                                <td data-label="What it ruled out">[What it ruled out]</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="case-section" id="architecture" aria-labelledby="architecture-title">
+                    <div class="page-heading-wrapper">
+                        <h2 class="page-subtitle" id="architecture-title">Architecture</h2>
+                    </div>
+                    <div class="case-prose">
+                        <p>[One paragraph on the shape of the system and the boundary that mattered most.] Each box is tagged with the layer it lives in.</p>
+                    </div>
+                    <figure class="diagram">
+                        <ol class="diagram-flow">
+                            <li class="diagram-node diagram-node-html">
+                                <p class="diagram-layer">L1 · Platform</p>
+                                <p class="diagram-title">[Browser]</p>
+                                <p class="diagram-text">[HTML first paint, progressive enhancement]</p>
+                            </li>
+                            <li class="diagram-node diagram-node-react">
+                                <p class="diagram-layer">L2 · Components</p>
+                                <p class="diagram-title">[UI layer]</p>
+                                <p class="diagram-text">[Typed components, form state]</p>
+                            </li>
+                            <li class="diagram-node diagram-node-next">
+                                <p class="diagram-layer">L3 · System</p>
+                                <p class="diagram-title">[API]</p>
+                                <p class="diagram-text">[Validation, idempotent writes]</p>
+                            </li>
+                            <li class="diagram-node diagram-node-next">
+                                <p class="diagram-layer">L3 · System</p>
+                                <p class="diagram-title">[Database]</p>
+                                <p class="diagram-text">[Schema, indexes, migrations]</p>
+                            </li>
+                        </ol>
+                        <figcaption class="diagram-caption">Fig. 1 — [Request path.]</figcaption>
+                    </figure>
+                </section>
+
+                <section class="case-section" id="decisions" aria-labelledby="decisions-title">
+                    <div class="page-heading-wrapper">
+                        <h2 class="page-subtitle" id="decisions-title">Key decisions</h2>
+                    </div>
+                    <ol class="case-decisions">
+                        <li class="case-decision">
+                            <div>
+                                <p class="case-decision-id">ADR-[n]</p>
+                                <h3 class="case-decision-title">Chose [option]</h3>
+                                <p class="case-decision-over">over [alternative]</p>
+                            </div>
+                            <p class="case-decision-why">[Why it won, tied to a constraint.]</p>
+                        </li>
+                        <li class="case-decision">
+                            <div>
+                                <p class="case-decision-id">ADR-[n]</p>
+                                <h3 class="case-decision-title">Chose [option]</h3>
+                                <p class="case-decision-over">over [alternative]</p>
+                            </div>
+                            <p class="case-decision-why">[Why it won, tied to a constraint.]</p>
+                        </li>
+                        <li class="case-decision">
+                            <div>
+                                <p class="case-decision-id">ADR-[n]</p>
+                                <h3 class="case-decision-title">Chose [option]</h3>
+                                <p class="case-decision-over">over [alternative]</p>
+                            </div>
+                            <p class="case-decision-why">[Why it won, tied to a constraint.]</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="case-section" id="ai-ledger" aria-labelledby="ai-ledger-title">
+                    <div class="page-heading-wrapper">
+                        <h2 class="page-subtitle" id="ai-ledger-title">AI ledger</h2>
+                    </div>
+                    <div class="case-prose">
+                        <p>Where AI touched this project, and how its output was checked. Anything not listed was written and reviewed by hand.</p>
+                    </div>
+                    <div class="data-table-wrapper">
+                        <table class="data-table">
+                            <thead>
+                            <tr>
+                                <th scope="col">Task</th>
+                                <th scope="col">AI role</th>
+                                <th scope="col">How it was verified</th>
+                                <th scope="col">Mark</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <th scope="row">[Task]</th>
+                                <td data-label="AI role">[Drafted]</td>
+                                <td data-label="How it was verified">[How it was checked]</td>
+                                <td data-label="Mark"><span class="mark mark-ai"><span aria-hidden="true">◇</span> ai-drafted · rewritten</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">[Task]</th>
+                                <td data-label="AI role">[Suggested]</td>
+                                <td data-label="How it was verified">[How it was checked]</td>
+                                <td data-label="Mark"><span class="mark mark-ai"><span aria-hidden="true">↯</span> ai-assisted · reviewed</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">[Task]</th>
+                                <td data-label="AI role">None</td>
+                                <td data-label="How it was verified">—</td>
+                                <td data-label="Mark"><span class="mark mark-hand"><span aria-hidden="true">✎</span> hand-written</span></td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="case-share">
+                        <p>Share of shipped code</p>
+                        <div class="case-share-bar" style="--share-hand: 80%" role="img" aria-label="[n]% hand-written, [n]% AI-assisted"></div>
+                        <p>[n]% hand · [n]% assisted</p>
+                    </div>
+                </section>
+
+                <section class="case-section" id="result" aria-labelledby="result-title">
+                    <div class="page-heading-wrapper">
+                        <h2 class="page-subtitle" id="result-title">Result</h2>
+                    </div>
+                    <div class="case-prose">
+                        <p>[What changed for users and for the business, with the numbers from the outcome strip, and how they were measured.]</p>
+                    </div>
+                </section>
+
+                <section class="case-section" id="what-id-change" aria-labelledby="what-id-change-title">
+                    <div class="page-heading-wrapper">
+                        <h2 class="page-subtitle" id="what-id-change-title">What I’d change</h2>
+                    </div>
+                    <div class="case-reflection">
+                        <dl class="case-reflection-list">
+                            <div>
+                                <dt>Keep</dt>
+                                <dd>[The decision that aged well]</dd>
+                            </div>
+                            <div>
+                                <dt>Change</dt>
+                                <dd>[The one you’d make differently, and why]</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <nav class="pager case-pager" aria-label="Case studies">
+            <a class="pager-link" href="../../#work">
+                <span class="pager-label"><span aria-hidden="true">←</span> All work</span>
+                <span class="pager-title">Selected work</span>
+            </a>
+            <a class="pager-link" href="../checkout-migration/">
+                <span class="pager-label">Next case study <span aria-hidden="true">→</span></span>
+                <span class="pager-title">Checkout migration</span>
+            </a>
+        </nav>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container colophon">
+        <p>
+            Build
+            <span>L1 html</span>
+        </p>
+        <p>
+            Route
+            <span>/work/design-system/</span>
+        </p>
+        <p>
+            Commit
+            <span>[hash]</span>
+        </p>
+        <p>
+            Transferred
+            <span>[_ kB]</span>
+        </p>
+        <p>
+            Written by
+            <span>[hand]</span>
+        </p>
+    </div>
+</footer>
+</body>
+</html>

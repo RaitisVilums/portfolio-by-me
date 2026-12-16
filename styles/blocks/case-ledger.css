@@ -1,0 +1,17 @@
+@layer blocks {
+    .case-share {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-sm) var(--space-lg);
+        font-family: var(--font-secondary);
+        font-size: var(--font-eyebrow);
+        color: var(--color-text-muted);
+
+        .case-share-bar {
+            flex: 0 1 16rem;
+            block-size: 6px;
+            background: linear-gradient(to right, var(--color-text) var(--share-hand), var(--color-accent) 0);
+        }
+    }
+}

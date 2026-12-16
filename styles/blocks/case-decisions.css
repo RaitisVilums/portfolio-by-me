@@ -1,0 +1,36 @@
+@layer blocks {
+    .case-decisions {
+        container: case-decisions / inline-size;
+
+        .case-decision {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            gap: var(--space-xl);
+            padding-block: var(--space-xl);
+            border-bottom: 1px solid var(--color-line);
+        }
+
+        .case-decision-id {
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            color: var(--color-text-subtle);
+        }
+
+        .case-decision-title {
+            font-size: var(--font-text-md);
+            font-weight: var(--weight-semibold);
+        }
+
+        :is(.case-decision-over, .case-decision-why) {
+            font-size: var(--font-text-sm);
+            color: var(--color-text-muted);
+        }
+    }
+
+    @container case-decisions (width < 36rem) {
+        .case-decisions .case-decision {
+            grid-template-columns: 1fr;
+            gap: var(--space-sm);
+        }
+    }
+}

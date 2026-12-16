@@ -15,6 +15,14 @@
 @import url("components/accordion.css");
 @import url("components/switcher.css");
 @import url("components/footprint.css");
+@import url("components/breadcrumb.css");
+@import url("components/facts.css");
+@import url("components/metrics.css");
+@import url("components/toc.css");
+@import url("components/data-table.css");
+@import url("components/diagram.css");
+@import url("components/mark.css");
+@import url("components/pager.css");
 
 @import url("blocks/header.css");
 @import url("blocks/hero.css");
@@ -27,5 +35,11 @@
 @import url("blocks/skills.css");
 @import url("blocks/contact.css");
 @import url("blocks/footer.css");
+
+@import url("blocks/case-hero.css");
+@import url("blocks/case-layout.css");
+@import url("blocks/case-decisions.css");
+@import url("blocks/case-ledger.css");
+@import url("blocks/case-reflection.css");
 
 @import url("utilities.css");

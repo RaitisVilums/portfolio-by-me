@@ -1,0 +1,46 @@
+@layer blocks {
+    .case-breadcrumb {
+        padding-top: var(--space-xl);
+    }
+
+    .case-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+        gap: var(--space-xl-5);
+        align-items: end;
+        padding-block: var(--space-xl-4) var(--space-xl-3);
+
+        .case-hero-intro {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xl);
+        }
+
+        .case-hero-eyebrow {
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            font-weight: var(--weight-semibold);
+            letter-spacing: var(--tracking-eyebrow);
+            text-transform: uppercase;
+            color: var(--color-accent);
+        }
+
+        .case-hero-standfirst {
+            max-width: 60ch;
+            font-size: var(--font-text-lg);
+            line-height: var(--leading-text-lg);
+            color: var(--color-text-muted);
+        }
+
+        .footprint-labels li:first-child::before {
+            content: "·" / "";
+            margin-right: var(--space-xs);
+        }
+
+        @media (width < 60rem) {
+            grid-template-columns: 1fr;
+            gap: var(--space-xl-2);
+            align-items: start;
+        }
+    }
+}

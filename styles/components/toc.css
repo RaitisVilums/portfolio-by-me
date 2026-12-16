@@ -1,0 +1,49 @@
+@layer components {
+    .toc {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-md);
+        font-size: var(--font-text-sm);
+
+        .toc-title {
+            padding-bottom: var(--space-sm);
+            border-bottom: 1px solid var(--color-line);
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            color: var(--color-text-muted);
+        }
+
+        ol {
+            counter-reset: toc;
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+        }
+
+        li {
+            counter-increment: toc;
+        }
+
+        a {
+            display: flex;
+            align-items: baseline;
+            gap: var(--space-xs);
+            padding-block: 2px;
+            color: var(--color-text-muted);
+
+            &::before {
+                content: counter(toc, decimal-leading-zero) / "";
+                font-family: var(--font-secondary);
+                font-size: var(--font-eyebrow);
+                line-height: inherit;
+                color: var(--color-text-subtle);
+            }
+
+            &:is(:hover, :focus-visible) {
+                color: var(--color-text);
+                text-decoration: underline;
+                text-underline-offset: var(--space-xs);
+            }
+        }
+    }
+}

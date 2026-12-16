@@ -36,6 +36,10 @@
                     text-underline-offset: var(--space-sm);
                     color: var(--color-text);
                 }
+
+                &[aria-current] {
+                    color: var(--color-text);
+                }
             }
         }
 

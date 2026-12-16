@@ -1,0 +1,41 @@
+@layer blocks {
+    .case-reflection {
+        container: case-reflection / inline-size;
+
+        .case-reflection-list {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+            > div {
+                display: flex;
+                flex-direction: column;
+                gap: var(--space-sm);
+                padding-inline-end: var(--space-xl);
+            }
+
+            > div + div {
+                padding-inline-start: var(--space-xl);
+                border-left: 1px solid var(--color-line);
+            }
+        }
+
+        dt {
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            color: var(--color-text-muted);
+        }
+    }
+
+    @container case-reflection (width < 32rem) {
+        .case-reflection .case-reflection-list {
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+
+            > div + div {
+                padding: var(--space-lg) 0 0;
+                border-left: 0;
+                border-top: 1px solid var(--color-line);
+            }
+        }
+    }
+}
