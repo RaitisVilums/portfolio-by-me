@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <!-- TODO: add initial-scale=1 → content="width=device-width, initial-scale=1" -->
+    <meta name="viewport" content="width=device-width">
+    <!-- TODO: delete this line, it only mattered for Internet Explorer -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Raitis Viļums The SWD :)</title>
+</head>
+
+<body>
+<!-- ============================================================
+     <Header />  — site logo, main nav, build switcher
+     ============================================================ -->
+<header>
+    <div>
+        <!-- TODO (optional): make the logo a home link → <a href="/">…</a> -->
+        <p>
+            <span>&lt;rv/&gt;</span> Raitis Viļums
+        </p>
+
+        <!-- TODO: root-relative links (/work.html) only work on a server, not when
+             opening the file from disk. Use a local server or drop the leading "/" -->
+        <nav>
+            <ul>
+                <li>
+                    <a href="/work.html">Work</a>
+                </li>
+                <li>
+                    <a href="/decisions.html">Decisions</a>
+                </li>
+                <li>
+                    <a href="/ai-practice.html">AI practice</a>
+                </li>
+                <li>
+                    <a href="/experience.html">Experience</a>
+                </li>
+                <li>
+                    <a href="/contact.html">Contact</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- TODO: these switch to another build = navigation, so use <a href="…">
+             not <button>. Buttons are for actions on this page. -->
+        <div>
+            <button>L1</button>
+            <button>L2</button>
+            <button>L3</button>
+        </div>
+    </div>
+</header>
+
+
+<main>
+
+    <div>
+        <!-- ============================================================
+             <Hero />
+             ============================================================ -->
+        <section>
+            <ul>
+                <li>
+                    <span>Full Stack Developer</span>
+                </li>
+                <li>
+                    <span>Latvia</span>
+                </li>
+                <li>
+                    <span>Riga</span>
+                </li>
+            </ul>
+            <!-- ✓ the ONE <h1> of the page. Everything else is h2/h3. -->
+            <h1>
+                <span>I build with AI.</span>
+                <span>I can build without it.</span>
+            </h1>
+
+            <!-- TODO: remove the spaces inside the spans: <span>Full Stack Developer</span> -->
+            <!-- TODO: typo → "Portfolio in three different versions" -->
+            <p>
+                I’m Raitis, a <span> Full Stack Developer </span> who builds for the web from the platform up.
+                Modern development is increasingly AI-assisted, but I want to show you <span> fundamentals </span>
+                behind the tools.
+                Porfolio in three different version, each built by hand to demonstrate how the same product can be
+                created at <span> different levels
+                    of abstraction</span>
+            </p>
+
+            <div>
+                <a href="/work.html">Selected work</a>
+                <!-- TODO: nothing on the page has id="ai-usage-section" yet.
+                     Add it to the <Waterline /> section below. -->
+                <a href="#ai-usage-section">How I use AI</a>
+            </div>
+
+            <!-- TODO: <blockquote> means "quoting someone else". This is your own note →
+                 use <p> or <aside> -->
+            <!-- TODO: missing space → "separate, <span>hand-written</span>" -->
+            <blockquote>
+                Pick a layer. Each one is a separate,<span>hand-written</span> build of this exact site :)
+            </blockquote>
+
+        </section>
+        <!-- ===================== </Hero> ===================== -->
+
+        <div>
+            <p>abstraction</p>
+        </div>
+
+        <!-- ============================================================
+             <LayerList />  — one <details> per build, like mapping over layers
+             ✓ <h2> inside <summary> is valid; fine to keep
+             ============================================================ -->
+        <div>
+            <!-- ── <LayerCard layer="L3" /> ── -->
+            <details name="projects">
+                <summary>
+                    <span>L3</span>
+                    <h2>Full Stack</h2>
+
+                    <span>[_ kB]</span>
+                    <span>open</span>
+
+                </summary>
+                <!-- TODO (optional): label/value pairs → <dl><dt>Adds</dt><dd>…</dd></dl> -->
+                <div>
+                    <div>
+                        <span>Adds</span>
+                        <p>Server rendering, data model, API, auth, persistence, deployment</p>
+                    </div>
+                    <div>
+                        <!-- TODO: "Stand on" → "Stands on" -->
+                        <span>Stand on</span>
+                        <p>Everything below: the same components and the same styles</p>
+                    </div>
+                    <div>
+                        <span>Proves</span>
+                        <p>I can own a system from schema to deploy.</p>
+                    </div>
+                    <div>
+                        <a href="index.html">Open next build</a>
+                        <a target="_blank" href="https://github.com/">View source</a>
+                    </div>
+                </div>
+            </details>
+
+            <!-- ── <LayerCard layer="L2" /> ── -->
+            <details name="projects">
+                <summary>
+                    <span>L2</span>
+                    <h2>React / Typescript</h2>
+
+                    <span>[_ kB]</span>
+                    <span>open</span>
+
+                </summary>
+                <div>
+                    <div>
+                        <span>Adds</span>
+                        <p>Components, typed contracts, state modelling, tests</p>
+                    </div>
+                    <div>
+                        <!-- TODO: "Stand on" → "Stands on" -->
+                        <span>Stand on</span>
+                        <p>The platform layer: the DOM, events, the cascade</p>
+                    </div>
+                    <div>
+                        <span>Proves</span>
+                        <p>I can design components a team can grow.</p>
+                    </div>
+                    <div>
+                        <a href="./index.html">Open react-ts build</a>
+                        <a target="_blank" href="https://github.com/">View source</a>
+                    </div>
+                </div>
+            </details>
+
+            <!-- ── <LayerCard layer="L1" open /> ── -->
+            <details name="projects" open>
+                <summary>
+                    <span>L1</span>
+                    <h2>HTML/CSS/JS</h2>
+
+                    <span>[_ kB]</span>
+                    <span>reading</span>
+
+                </summary>
+                <div>
+                    <div>
+                        <span>Adds</span>
+                        <p>Semantics, layout, the DOM, events, fetch, accessibility</p>
+                    </div>
+                    <div>
+                        <!-- TODO: "Stand on" → "Stands on" -->
+                        <span>Stand on</span>
+                        <p>Only the browser</p>
+                    </div>
+                    <div>
+                        <span>Proves</span>
+                        <p>I understand what every framework compiles down to</p>
+                    </div>
+                    <div>
+                        <!-- TODO: copy-paste from L2 — this is the L1 build. You're already
+                             on it, so drop the link or mark it aria-current="page" -->
+                        <a href="./index.html">Open react-ts build</a>
+                        <a target="_blank" href="https://github.com/">View source</a>
+                    </div>
+                </div>
+            </details>
+
+            <div>
+                <span>L0</span>
+                <!-- TODO: typo → "the parser" -->
+                <span>The browser -> HTTP, the parses, the render pipeline.</span>
+            </div>
+        </div>
+        <!-- ===================== </LayerList> ===================== -->
+    </div>
+
+    <!-- ============================================================
+         <Comparison />
+         ============================================================ -->
+    <section>
+        <div>
+            <div>
+                <h2>What changes between layers</h2>
+                <!-- TODO: empty element just for looks → draw it in CSS (border / ::before) -->
+                <span></span>
+                <!-- TODO: typo in file name → comparison.html -->
+                <a href="./comparision.html">Full comparison</a>
+            </div>
+            <p>
+                Same content, same tokens, shared style contract.
+                Only implementation moves, each step up the stack is a trade I can explain.
+            </p>
+        </div>
+        <!-- TODO (biggest one left): this is a TABLE built out of lists.
+             Rows = Rendering, State, …; columns = L1, L2, L3. Rebuild as:
+             <table>
+               <thead><tr><th></th><th scope="col">L1</th>…</tr></thead>
+               <tbody><tr><th scope="row">Rendering</th><td>Static documents</td>…</tr></tbody>
+             </table>
+             The empty <li></li> below is the giveaway: it's an empty table corner cell. -->
+        <div>
+            <ul>
+                <li></li>
+                <li><span>Rendering</span></li>
+                <li><span>State</span></li>
+                <li><span>Routing</span></li>
+                <li><span>Styling</span></li>
+                <li><span>Data</span></li>
+                <li><span>Build step</span></li>
+                <li><span>Dependencies</span></li>
+            </ul>
+            <ul>
+                <li><span>L1</span><span>HTML/CSS/JS</span></li>
+                <li><span>Static documents</span></li>
+                <li><span>The DOM and the URL</span></li>
+                <li><span>Files and links</span></li>
+                <li><span>Cascade layers, custom properties</span></li>
+                <li><span>Inline JSON</span></li>
+                <li><span>None</span></li>
+                <li><span>0</span></li>
+            </ul>
+            <ul>
+                <li><span>L2</span><span>React/Typescript</span></li>
+                <li><span>Client components</span></li>
+                <li><span>Hooks and reducers</span></li>
+                <li><span>Client router</span></li>
+                <li><span>Shared CSS contract</span></li>
+                <li><span>Typed content modules</span></li>
+                <li><span>Bundler, type-checked</span></li>
+                <li><span>[n_count]</span></li>
+            </ul>
+            <ul>
+                <li><span>L3</span> <span>Full stack</span></li>
+                <li><span>Server-first, streamed</span></li>
+                <li><span>Server and cache</span></li>
+                <li><span>File-system routes</span></li>
+                <li><span>Shared CSS contract</span></li>
+                <li><span>Database and API</span></li>
+                <li><span>CI, preview deploys</span></li>
+                <li><span>[n_count]</span></li>
+            </ul>
+        </div>
+
+    </section>
+    <!-- ===================== </Comparison> ===================== -->
+
+    <!-- ============================================================
+         <SelectedWork />
+         ============================================================ -->
+    <section>
+        <div>
+            <h2>Selected work</h2>
+            <ul>
+                <li>Footprint</li>
+                <li>layers each project touches</li>
+            </ul>
+        </div>
+
+        <ul>
+            <!-- ── <ProjectCard /> ── whole card is one link; valid as long as there is
+                 no other link or button inside it -->
+            <li>
+                <a target="_blank" href="https://github.com/">
+                    <div>
+                        <h3>[Project name]</h3>
+                        <ul>
+                            <li>[Year]</li>
+                            <li>[Role]</li>
+                        </ul>
+                    </div>
+                    <p>[One-line outcome with a number — e.g. cut p95 latency from 900 to 220 ms]</p>
+                    <div>
+                        <div>
+                            <!-- ✓ OK if these are footprint bars you'll style later (decoration) -->
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <ul>
+                                <li>L1</li>
+                                <li>L2</li>
+                                <li>L3</li>
+                            </ul>
+                        </div>
+                    </div>
+                </a>
+            </li>
+        </ul>
+
+    </section>
+    <!-- ===================== </SelectedWork> ===================== -->
+
+    <!-- ============================================================
+         <Waterline />
+         ============================================================ -->
+    <!-- TODO: add id="ai-usage-section" here so the hero link "How I use AI" lands on it -->
+    <section>
+        <div>
+            <h2>
+                The waterline: what I let AI speed up, and what stays mine.
+            </h2>
+        </div>
+
+        <div>
+            <ul>
+                <li>Boilerplate and scaffolding</li>
+                <li>Test fixtures and first drafts</li>
+                <li>Reading unfamiliar docs faster</li>
+                <li>Refactor options I then judge</li>
+            </ul>
+            <div>
+                <p>AI accelerates ↑</p>
+                <p>↓ I own</p>
+            </div>
+            <ul>
+                <li>Architecture and boundaries</li>
+                <li>Data models and contracts</li>
+                <li>Accessibility and security</li>
+                <li>Review of every line that ships</li>
+            </ul>
+        </div>
+        <div>
+            <p>This site sits entirely below the line: no generated code in any of the three builds. Each case study
+                states where AI was used, and how its output was checked.</p>
+            <!-- TODO: placeholder href="/" → point at the real policy page -->
+            <a href="/">Read the full policy →</a>
+        </div>
+    </section>
+    <!-- ===================== </Waterline> ===================== -->
+
+    <div>
+        <!-- ============================================================
+             <Decisions />
+             ============================================================ -->
+        <section>
+            <div>
+                <!-- TODO: <h1> → <h2> (only the hero has an h1) -->
+                <h1>Decisions</h1>
+                <!-- TODO: empty element just for looks → draw it in CSS -->
+                <span></span>
+                <!-- TODO: placeholder href="/" → point at the real log page -->
+                <a href="/">Log →</a>
+            </div>
+            <!-- TODO: no space before <span> → reads "…L1 buildAccepted" without CSS.
+                 Add a space, or put the status in its own element -->
+            <ul>
+                <li>Zero runtime dependencies in the L1 build<span>Accepted</span></li>
+                <li>One CSS contract shared by all three builds<span>Accepted</span></li>
+                <li>Build switching is navigation, not client state<span>Accepted</span></li>
+                <li>Server rendering by default in the L3 build<span>Proposed</span></li>
+            </ul>
+        </section>
+        <!-- ===================== </Decisions> ===================== -->
+
+        <!-- ============================================================
+             <Principles />
+             ============================================================ -->
+        <section>
+            <!-- TODO: <h1> → <h2> -->
+            <h1>Principles</h1>
+            <!-- TODO (optional): title + description pairs → <dl><dt>…</dt><dd>…</dd></dl>
+                 or <h3> + <p> per item -->
+            <ul>
+                <li>
+                    <p>Platform first</p>
+                    <span>Reach for what the browser already does before adding a layer.</span>
+                </li>
+
+                <li>
+                    <p>Every abstraction pays rent</p>
+                    <span>A dependency must save more than it costs to understand.</span>
+                </li>
+
+                <li>
+                    <p>Accessible by construction</p>
+                    <span>Semantics first; ARIA only where HTML runs out.</span>
+                </li>
+
+                <li>
+                    <p>Tools accelerate, judgement decides</p>
+                    <span>[MY WORDING]</span>
+                </li>
+            </ul>
+        </section>
+        <!-- ===================== </Principles> ===================== -->
+    </div>
+
+    <!-- ============================================================
+         <Experience />
+         ============================================================ -->
+    <section>
+        <div>
+            <h2>Experience</h2>
+            <!-- ✓ href = which file, download = save it instead of opening -->
+            <a href="cv.pdf" download="RaitisVilums_CV.pdf">CV (PDF) →</a>
+        </div>
+        <ul>
+            <li>
+                <!-- TODO (optional): <time datetime="2021">2021</time> – <time datetime="2026">2026</time> -->
+                <p>[2021] - [2026]</p>
+                <!-- TODO: no space → reads "[Role][Company]" without CSS -->
+                <p>[Role]<span>[Company]</span></p>
+                <ul>
+                    <li>Technology stack</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+    <!-- ===================== </Experience> ===================== -->
+
+
+    <!-- ============================================================
+         <Skills />
+         ============================================================ -->
+    <section>
+        <h2>Skill, by layer</h2>
+        <div>
+            <div>
+                <!-- TODO: <h2> → <h3> (it sits under the "Skill, by layer" h2) -->
+                <h2>L3 Systems</h2>
+                <p>Next.js · [Database] · API design · Auth · Caching · CI/CD · [more]</p>
+            </div>
+            <div>
+                <!-- TODO: <h2> → <h3> -->
+                <h2>L2 Components</h2>
+                <p>React · TypeScript · State modelling · Component APIs · Testing · [more]</p>
+            </div>
+            <div>
+                <!-- TODO: <h2> → <h3>, and L3 → L1 (this is the platform layer) -->
+                <h2>L3 Platform</h2>
+                <p>Semantic HTML · Modern CSS · DOM and events · Web APIs · Accessibility · Performance</p>
+            </div>
+        </div>
+    </section>
+    <!-- ===================== </Skills> ===================== -->
+
+    <!-- ============================================================
+         <Contact />
+         ============================================================ -->
+    <section>
+        <div>
+            <!-- TODO: an email isn't a heading. Use
+                 <h2>Contact</h2>
+                 <a href="mailto:rvilums80@gmail.com">rvilums80@gmail.com</a> -->
+            <h2>rvilums80@gmail.com</h2>
+            <!-- TODO: these are plain text → wrap each in <a href="…">.
+                 Also "Github" → "GitHub" -->
+            <ul>
+                <li>Github</li>
+                <li>LinkedIn</li>
+                <li>CV</li>
+            </ul>
+        </div>
+    </section>
+    <!-- ===================== </Contact> ===================== -->
+</main>
+
+
+<!-- ============================================================
+     <Footer />  — colophon
+     TODO (optional): label/value pairs → <dl><dt>Commit</dt><dd>[hash]</dd></dl>
+     ============================================================ -->
+<footer>
+    <p>
+        09 / Colophon
+        <span>L1 html</span>
+    </p>
+    <p>
+        Commit
+        <span>[hash]</span>
+    </p>
+    <p>
+        Built
+        <span>[date]</span>
+    </p>
+    <p>
+        Transferred
+        <span>[_ kB]</span>
+    </p>
+    <p>
+        Dependencies
+        <span>0</span>
+    </p>
+    <!-- TODO: "Raiti's" reads as someone called Raiti → "Raitis' hands" -->
+    <p>
+        Written by
+        <span>Raiti's hands</span>
+    </p>
+</footer>
+</body>
+</html>

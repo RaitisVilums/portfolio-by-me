@@ -1,0 +1,5 @@
+.idea/
+.impeccable/
+.DS_Store  git add .
+           git commit -m "Initial commit"
+           git branch -M main
