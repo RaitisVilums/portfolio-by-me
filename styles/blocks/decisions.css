@@ -1,0 +1,35 @@
+@layer blocks {
+    .decision-list {
+        container: decisions / inline-size;
+
+        .decision-item {
+            display: grid;
+            grid-template-columns: var(--space-xl-5) 1fr auto;
+            gap: var(--space-lg);
+            align-items: baseline;
+            padding-block: var(--space-md);
+            border-bottom: 1px solid var(--color-line);
+            font-size: var(--font-text-sm);
+        }
+
+        .decision-id {
+            font-family: var(--font-secondary);
+            font-size: var(--font-label);
+            color: var(--color-text-subtle);
+        }
+    }
+
+    @container decisions (width < 28rem) {
+        .decision-list {
+            .decision-item {
+                grid-template-columns: auto 1fr;
+                row-gap: var(--space-xs);
+
+                p {
+                    grid-row: 2;
+                    grid-column: 1 / -1;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+@layer components {
+    .status {
+        font-family: var(--font-secondary);
+        font-size: var(--font-eyebrow);
+        font-weight: var(--weight-semibold);
+    }
+
+    .status-accepted {
+        color: var(--color-success);
+    }
+
+    .status-proposed {
+        color: var(--color-warning);
+    }
+}

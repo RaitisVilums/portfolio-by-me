@@ -1,0 +1,33 @@
+@layer layout {
+    .container {
+        max-width: var(--container-max);
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 var(--space-lg);
+    }
+
+    .section {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xl-2);
+        padding-bottom: var(--space-xl-6);
+    }
+
+    .split-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-xl-3);
+        padding-bottom: var(--space-xl-6);
+
+        .split-column {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xl);
+        }
+
+        @media (width < 48rem) {
+            grid-template-columns: 1fr;
+            row-gap: var(--space-xl-4);
+        }
+    }
+}

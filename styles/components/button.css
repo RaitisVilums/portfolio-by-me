@@ -1,0 +1,59 @@
+@layer components {
+    .btn {
+        font-size: var(--font-label);
+        padding: var(--space-md) var(--space-lg);
+        cursor: pointer;
+        transition: background-color var(--duration-fast), border var(--duration-fast), color var(--duration-base);
+        font-weight: 600;
+        border-radius: var(--radius-sm);
+        display: inline-flex;
+        align-items: center;
+        gap: var(--space-xs);
+
+        svg {
+            color: currentColor;
+            width: var(--font-label);
+            height: var(--font-label);
+            transition: transform var(--duration-fast);
+        }
+
+        &:hover {
+            svg {
+                transform: translateX(calc(var(--space-xs) / 2));
+            }
+        }
+
+        &:focus {
+            outline-offset: calc(var(--space-xs) / 1.5);
+        }
+    }
+
+    .btn-primary {
+        background-color: var(--color-accent);
+        color: var(--color-on-accent);
+        border: 1px solid var(--color-accent);
+
+        &:hover {
+            background-color: var(--color-accent-hover);
+            color: var(--color-accent-soft);
+        }
+
+        &:focus {
+            outline: 1px solid var(--color-focus-ring);
+        }
+    }
+
+    .btn-secondary {
+        background-color: transparent;
+        color: var(--color-text);
+        border: 1px solid var(--color-text);
+
+        &:hover {
+            background-color: color-mix(in srgb, var(--color-text) 20%, transparent);
+        }
+
+        &:focus {
+            outline: 1px solid var(--color-text);
+        }
+    }
+}

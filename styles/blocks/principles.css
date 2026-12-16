@@ -1,0 +1,33 @@
+@layer blocks {
+    .principle-list {
+        counter-reset: principle;
+
+        .principle-item {
+            counter-increment: principle;
+            display: grid;
+            grid-template-columns: var(--space-xl-3) 1fr;
+            row-gap: var(--space-xs);
+            padding-block: var(--space-lg);
+            border-bottom: 1px solid var(--color-line);
+
+            &::before {
+                content: counter(principle, decimal-leading-zero);
+                grid-row: span 2;
+                font-family: var(--font-secondary);
+                font-size: var(--font-eyebrow);
+                color: var(--color-text-subtle);
+            }
+        }
+
+        .principle-title {
+            font-size: var(--font-text-md);
+            font-weight: var(--weight-semibold);
+        }
+
+        .principle-text {
+            font-size: var(--font-text-sm);
+            line-height: var(--leading-text-sm);
+            color: var(--color-text-muted);
+        }
+    }
+}

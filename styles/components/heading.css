@@ -1,0 +1,91 @@
+@layer components {
+    .page-title {
+        font-size: var(--font-display-xl);
+        display: inline-flex;
+        flex-direction: column;
+        line-height: var(--leading-display-xl);
+    }
+
+    .page-heading-wrapper {
+        border-top: 2px solid var(--color-line-strong);
+        padding-top: var(--space-lg);
+        display: flex;
+        align-items: stretch;
+        gap: var(--space-xl);
+        flex-direction: column;
+
+        .page-heading {
+            display: flex;
+            align-items: baseline;
+            gap: var(--space-lg);
+            flex: 1;
+
+            &::after {
+                content: "";
+                flex: 1;
+                border-bottom: 2px solid var(--color-line-strong);
+            }
+
+            .link {
+                order: 1;
+                white-space: nowrap;
+            }
+
+            .page-heading-meta {
+                order: 1;
+                white-space: nowrap;
+                font-family: var(--font-secondary);
+                font-size: var(--font-eyebrow);
+                letter-spacing: var(--tracking-eyebrow);
+                color: var(--color-text-subtle);
+            }
+        }
+
+        @media (width < 40rem) {
+            .page-heading {
+                flex-wrap: wrap;
+                row-gap: var(--space-sm);
+
+                &::after {
+                    display: none;
+                }
+
+                .page-heading-meta {
+                    white-space: normal;
+                }
+            }
+        }
+
+        .page-subtitle {
+            font-size: var(--font-heading-lg);
+            counter-increment: section;
+
+            &::before {
+                content: counter(section, decimal-leading-zero);
+                font-family: var(--font-secondary);
+                color: var(--color-accent);
+                margin-right: var(--space-sm);
+                font-size: var(--font-label);
+                letter-spacing: var(--tracking-eyebrow);
+            }
+        }
+
+        .page-heading-content {
+            max-width: var(--container-content);
+        }
+    }
+
+    .section-eyebrow {
+        counter-increment: section;
+        font-family: var(--font-secondary);
+        font-size: var(--font-eyebrow);
+        font-weight: var(--weight-semibold);
+        letter-spacing: var(--tracking-eyebrow);
+        text-transform: uppercase;
+        color: var(--color-accent);
+
+        &::before {
+            content: counter(section, decimal-leading-zero) " / ";
+        }
+    }
+}

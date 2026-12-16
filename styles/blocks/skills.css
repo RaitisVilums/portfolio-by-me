@@ -1,0 +1,48 @@
+@layer blocks {
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-xl-2);
+
+        .skills-layer {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+            padding-top: var(--space-md);
+            border-top: 2px solid var(--stack-color);
+        }
+
+        .skills-layer-html {
+            --stack-color: var(--color-stack-html);
+        }
+
+        .skills-layer-react {
+            --stack-color: var(--color-stack-react);
+        }
+
+        .skills-layer-next {
+            --stack-color: var(--color-stack-next);
+        }
+
+        .skills-title {
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            font-weight: var(--weight-semibold);
+            letter-spacing: var(--tracking-eyebrow);
+            color: var(--stack-color);
+        }
+
+        .skills-text {
+            font-size: var(--font-text-sm);
+            line-height: var(--leading-text-sm);
+            color: var(--color-text-muted);
+        }
+    }
+
+    @media (width < 48rem) {
+        .skills-grid {
+            grid-template-columns: 1fr;
+            gap: var(--space-xl);
+        }
+    }
+}

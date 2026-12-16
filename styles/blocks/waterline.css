@@ -1,0 +1,97 @@
+@layer blocks {
+    .waterline-section {
+        gap: var(--space-xl-3);
+
+        .waterline-heading {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl-4);
+            align-items: center;
+        }
+
+        .waterline-title {
+            font-size: var(--font-display);
+            line-height: var(--leading-display);
+            letter-spacing: var(--tracking-display);
+            font-weight: var(--weight-semibold);
+        }
+
+        .waterline-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--space-xl);
+        }
+
+        .waterline-list-above {
+            padding-bottom: var(--space-lg);
+            color: var(--color-text-muted);
+        }
+
+        .waterline-list-below {
+            padding-top: var(--space-lg);
+            font-weight: var(--weight-semibold);
+        }
+
+        .waterline-marker {
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            font-weight: var(--weight-semibold);
+            letter-spacing: var(--tracking-eyebrow);
+            text-transform: uppercase;
+
+            .waterline-marker-above {
+                flex: 1;
+                display: flex;
+                align-items: center;
+                gap: var(--space-md);
+                color: var(--color-accent);
+
+                &::after {
+                    content: "";
+                    flex: 1;
+                    border-top: 2px solid var(--color-accent);
+                }
+            }
+        }
+
+        .waterline-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: var(--space-xl);
+            padding-top: var(--space-xl);
+            border-top: 1px solid var(--color-line);
+
+            p {
+                max-width: var(--container-content);
+                font-size: var(--font-text-sm);
+            }
+        }
+
+        @media (width < 48rem) {
+            .waterline-heading {
+                grid-template-columns: 1fr;
+                gap: var(--space-md);
+            }
+
+            .waterline-list {
+                grid-template-columns: repeat(2, 1fr);
+                gap: var(--space-md) var(--space-xl);
+            }
+
+            .waterline-footer {
+                flex-direction: column;
+            }
+        }
+
+        @media (width < 36rem) {
+            .waterline-list {
+                grid-template-columns: 1fr;
+                gap: var(--space-sm);
+            }
+        }
+    }
+}

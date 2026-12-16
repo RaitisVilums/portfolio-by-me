@@ -1,0 +1,22 @@
+@layer base {
+    *, *::before, *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    ul, ol {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    summary::-webkit-details-marker {
+        display: none;
+    }
+
+    :where(a) {
+        color: inherit;
+        text-decoration: none;
+    }
+}

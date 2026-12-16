@@ -1,0 +1,32 @@
+@layer base {
+    body {
+        margin: 0;
+        background: var(--color-bg);
+        color: var(--color-text);
+        font-family: var(--font-main);
+        font-size: var(--font-text-md);
+        line-height: var(--leading-text-md);
+    }
+
+    main {
+        counter-reset: section;
+    }
+
+    table {
+        border-collapse: collapse;
+        text-align: left;
+    }
+
+    thead th,
+    thead td {
+        border-bottom: 1px solid var(--color-line-strong);
+    }
+
+    tbody tr {
+        border-bottom: 1px solid var(--color-line);
+    }
+
+    th, td {
+        padding: var(--space-md) var(--space-lg);
+    }
+}

@@ -1,0 +1,25 @@
+@layer components {
+    .span-html {
+        color: var(--color-stack-html);
+        font-weight: 600;
+        font-size: var(--font-text-sm);
+    }
+
+    .span-react {
+        color: var(--color-stack-react);
+        font-weight: 600;
+        font-size: var(--font-text-sm);
+    }
+
+    .span-next {
+        color: var(--color-stack-next);
+        font-weight: 600;
+        font-size: var(--font-text-sm);
+    }
+
+    .span-muted {
+        color: var(--color-text-muted);
+        font-weight: 600;
+        font-size: var(--font-text-sm);
+    }
+}

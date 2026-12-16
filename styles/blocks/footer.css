@@ -1,0 +1,39 @@
+@layer blocks {
+    .footer {
+        container: footer / inline-size;
+        border-top: 1px solid var(--color-line);
+        padding-block: var(--space-xl-2);
+
+        .colophon {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: var(--space-lg);
+            font-family: var(--font-secondary);
+            font-size: var(--font-eyebrow);
+            color: var(--color-text-subtle);
+
+            p {
+                display: flex;
+                flex-direction: column;
+                gap: var(--space-xs);
+            }
+
+            span {
+                color: var(--color-text);
+            }
+        }
+    }
+
+    @container footer (width < 56rem) {
+        .footer .colophon {
+            grid-template-columns: repeat(3, 1fr);
+            row-gap: var(--space-xl);
+        }
+    }
+
+    @container footer (width < 32rem) {
+        .footer .colophon {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+}

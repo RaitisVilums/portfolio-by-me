@@ -1,0 +1,11 @@
+@layer components {
+    .code {
+        font-size: var(--font-text-lg);
+        font-family: var(--font-secondary);
+        color: var(--color-text);
+
+        .code-separator {
+            color: var(--color-accent);
+        }
+    }
+}
